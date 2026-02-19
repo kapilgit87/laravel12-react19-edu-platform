@@ -1,0 +1,140 @@
+.admin-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #f4f6f9;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.admin-content {
+  flex: 1;
+  padding: 40px;
+}
+
+.page-title {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+.success-message {
+  background: #d4edda;
+  color: #155724;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+
+/* Card */
+.card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+  margin-bottom: 40px;
+}
+
+.form-title {
+  margin-bottom: 15px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.form-input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+.form-input:focus {
+  border-color: #3498db;
+  outline: none;
+}
+
+.file-input {
+  margin-bottom: 15px;
+}
+
+.btn {
+  padding: 8px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.btn-add {
+  background: #28a745;
+  color: white;
+}
+
+.btn-update {
+  background: #f39c12;
+  color: white;
+}
+
+.btn-edit {
+  background: #f39c12;
+  color: white;
+  margin-right: 10px;
+}
+
+.btn-delete {
+  background: #dc3545;
+  color: white;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.content-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+
+.content-card:hover {
+  transform: translateY(-5px);
+}
+
+.content-title {
+  margin-bottom: 10px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.content-text {
+  font-size: 14px;
+  color: #555;
+}
+
+.content-image {
+  width: 100%;
+  margin-top: 12px;
+  border-radius: 6px;
+  object-fit: cover;
+  max-height: 200px;
+}
+
+.btn-group {
+  margin-top: 15px;
+}
+
+@media (max-width: 768px) {
+  .admin-content {
+    padding: 20px;
+  }
+}

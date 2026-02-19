@@ -1,0 +1,102 @@
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+/* Hero */
+.buy-hero {
+  background: linear-gradient(to right, #ff7a59, #ff5a36);
+  color: #fff;
+  padding: 120px 20px 80px;
+}
+.buy-hero h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+.buy-hero p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+}
+.btn-buy {
+  background-color: #2575fc;
+  color: #fff;
+  border: none;
+  padding: 15px 35px;
+  font-size: 1.1rem;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.btn-buy:hover {
+  transform: scale(1.05);
+  background-color: #6a11cb;
+}
+
+/* Course Details */
+.course-details {
+  padding: 80px 20px;
+}
+.course-details h2 {
+  font-size: 2.2rem;
+  margin-bottom: 15px;
+}
+.course-details p {
+  color: #666;
+  margin-bottom: 50px;
+}
+.details-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+}
+.details-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 25px 15px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+}
+.details-card h3 {
+  margin-bottom: 10px;
+  color: #ff5a36;
+}
+.details-card p {
+  color: #555;
+}
+.details-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+/* Course Features */
+.course-features {
+  background-color: #f7f7f7;
+  padding: 80px 20px;
+}
+.course-features h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+.course-features ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 30px;
+}
+.course-features li {
+  font-size: 1.1rem;
+  padding: 10px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .buy-hero h1 {
+    font-size: 2.2rem;
+  }
+  .buy-hero p {
+    font-size: 1rem;
+  }
+}

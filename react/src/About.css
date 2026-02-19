@@ -1,0 +1,165 @@
+       * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #f4f7fb;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Header */
+        .hero {
+            background: linear-gradient(135deg, #4e73df, #1cc88a);
+            color: white;
+            /* padding: 80px 20px; */
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 700px;
+            margin: auto;
+            opacity: 0.95;
+        }
+
+        /* About Section */
+        .about {
+            padding: 70px 10%;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .about-text {
+            flex: 1 1 500px;
+        }
+
+        .about-text h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+            color: #4e73df;
+        }
+
+        .about-text p {
+            margin-bottom: 15px;
+            font-size: 16px;
+        }
+
+        .about-image {
+            flex: 1 1 400px;
+        }
+
+        .about-image img {
+            width: 100%;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        /* Stats Section */
+        .stats {
+            background: white;
+            padding: 60px 10%;
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            text-align: center;
+        }
+
+        .stat-box {
+            flex: 1 1 200px;
+            margin: 20px;
+        }
+
+        .stat-box h3 {
+            font-size: 40px;
+            color: #1cc88a;
+        }
+
+        .stat-box p {
+            font-size: 16px;
+            margin-top: 10px;
+        }
+
+        /* Team Section */
+        .team {
+            padding: 70px 10%;
+            text-align: center;
+        }
+
+        .team h2 {
+            font-size: 32px;
+            margin-bottom: 40px;
+            color: #4e73df;
+        }
+
+        .team-members {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+        }
+
+        .member {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            width: 250px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .member:hover {
+            transform: translateY(-10px);
+        }
+
+        .member img {
+            width: 100%;
+            border-radius: 12px;
+            margin-bottom: 15px;
+        }
+
+        .member h4 {
+            margin-bottom: 5px;
+        }
+
+        .member p {
+            font-size: 14px;
+            color: #777;
+        }
+
+        /* Footer */
+        footer {
+            background: #2e3a59;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+
+        /* Responsive */
+        @media(max-width: 768px) {
+            .hero h1 {
+                font-size: 32px;
+            }
+            .about {
+                padding: 40px 5%;
+            }
+            .stats {
+                padding: 40px 5%;
+            }
+            .team {
+                padding: 40px 5%;
+            }
+        }
+
+ 
